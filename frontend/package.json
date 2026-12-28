@@ -4,7 +4,7 @@
   "private": true,
   "dependencies": {
     "axios": "^1.20.0",
-    "npm-check-updates": "^19.3.1",
+    "npm-check-updates": "^23.1.0",
     "react": "^16.14.0",
     "react-dom": "^16.14.0",
     "react-router-dom": "^4.2.2",
